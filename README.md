@@ -3,6 +3,7 @@
 An onchain dead man's switch on Solana. Check in now and then. If you go silent, your SOL passes to the people you love.
 
 🔗 **Live app:** https://v0-solwill.vercel.app
+🐦 **Post:** https://x.com/kratika1324/status/2126934183503388910?a=KSx6fCKXVaiWNXEzUjo&s=20
 🎥 **Demo video:** [Watch on Google Drive](https://drive.google.com/drive/folders/124-Q2qOqtMtzEBIlnrMDmqdLlARVs1FZ)
 ⛓️ **Program (devnet):** `5QyjXjweKPfaGmQw11ArWfg7vK59JJ9xcnQwJWiAhdPw`
 🔍 **Explorer:** [View on Solana Explorer](https://explorer.solana.com/address/5QyjXjweKPfaGmQw11ArWfg7vK59JJ9xcnQwJWiAhdPw?cluster=devnet)
